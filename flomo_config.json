@@ -1,0 +1,5 @@
+{
+    "api_url": "https://flomoapp.com/api/v1/memo/list/",
+    "cookie": "请替换为你的 flomo 登录 Cookie",
+    "output_dir": "/workspace/思维碎片"
+}
