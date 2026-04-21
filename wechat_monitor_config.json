@@ -1,0 +1,11 @@
+{
+    "accounts": [
+        {
+            "name": "suibe青春统数",
+            "rss_url": "https://rsshub.app/wechat/mp/search/suibe青春统数",
+            "description": "上海对外经贸大学青春统数公众号"
+        }
+    ],
+    "check_interval_minutes": 5,
+    "output_dir": "/workspace/wechat_articles"
+}
