@@ -1,0 +1,1 @@
+flomo\nbeautifulsoup4\nhtml2text\nrequests
